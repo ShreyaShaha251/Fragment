@@ -1,0 +1,23 @@
+<mvc:View controllerName="fragments.controller.View1"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m">
+    <Page id="page" title="{i18n>title}">
+    
+    <VBox >
+    <Button id="btn2" text="Open Dialog" press="onOpenDialog"></Button>
+   
+  <Text text="Selected Product Details:" />
+  <Text text="Product ID: {detail>/ProductID}" />
+  <Text text="Product Name: {detail>/ProductName}" />
+  <Text text="Supplier ID: {detail>/SupplierID}" />
+  <Text text="Category ID: {detail>/CategoryID}" />
+  <Text text="Quantity Per Unit: {detail>/QuantityPerUnit}" />
+  <Text text="Unit Price: {detail>/UnitPrice}" />
+  <Text text="Units In Stock: {detail>/UnitsInStock}" />
+  <Text text="Units On Order: {detail>/UnitsOnOrder}" />
+  <Text text="Reorder Level: {detail>/ReorderLevel}" />
+  <Text text="Discontinued: {detail>/Discontinued}" />
+
+    </VBox>
+    </Page>
+</mvc:View>
